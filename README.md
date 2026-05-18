@@ -16,7 +16,7 @@ This project will be an interactive Python game based off of Personality Psychol
 - update_trait_scores() - Updates the player's Big Five personality trait scores after each decision
 - get_highest_trait() - Determines which personality trait has the highest score at the end of the game
 - show_final_result() - Displays the player's final personality type and description
-- `est-project.py - Contains tests for score creation, score updates, and highest personality trait logic
+- test-project.py - Contains tests for score creation, score updates, and highest personality trait logic
 - README.md - Project overview with setup instructions, testing information, code structure, and development challenges
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
