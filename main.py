@@ -260,7 +260,71 @@ def main():
     evening_choice = play_scenario(evening_scenario)
     scores = update_trait_scores(evening_choice, scores)
 
+    # This final scenario will change depending on the player's strongest trait so far.
     current_trait = get_highest_trait(scores)
+
+    if current_trait == "conscientiousness":
+        final_scenario = {
+            "title": "Late Night",
+            "text": "After a productive day, your brain still isn't fully ready to relax yet as you lay in bed. You are...",
+            "options": [
+                {
+                    "text": "Sending your friends funny TikToks.",
+                    "traits": {"extraversion": 2}
+                },
+                {
+                    "text": "Taking a melatonin to make sure you have enough sleep for tomorrow.",
+                    "traits": {"conscientiousness": 2}
+                },
+                {
+                    "text": "Researching something completely random that you for some reason must know right now.",
+                    "traits": {"openness": 2}
+                }
+            ]
+        }
+
+    elif current_trait == "openness":
+        final_scenario = {
+            "title": "Late Night",
+            "text": "After a long day, you're still thinking of new things in bed. You are...",
+            "options": [
+                {
+                    "text": "Planning a future creative project.",
+                    "traits": {"openness": 2}
+                },
+                {
+                    "text": "Falling into a YouTube rabbit hole about deep sea creatures.",
+                    "traits": {"openness": 2}
+                },
+                {
+                    "text": "Texting your friends about all the things you tried today.",
+                    "traits": {"extraversion": 2}
+                }
+            ]
+        }
+
+    else:
+        final_scenario = {
+            "title": "Still Thinking",
+            "text": "After a full day, you're lying in bed still thinking.",
+            "options": [
+                {
+                    "text": "Overthink about something embarrassing from earlier.",
+                    "traits": {"neuroticism": 2}
+                },
+                {
+                    "text": "Start reading old messages.",
+                    "traits": {"agreeableness": 2}
+                },
+                {
+                    "text": "Decide tomorrow is going to be your most productive day ever.",
+                    "traits": {"conscientiousness": 2}
+                }
+            ]
+        }
+
+    final_choice = play_scenario(final_scenario)
+    scores = update_trait_scores(final_choice, scores)
 
     print("\nThe day has finally come to an end...")
     print("Your choices throughout the day shaped your personality result.")
