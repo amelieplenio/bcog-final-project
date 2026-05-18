@@ -44,7 +44,7 @@ def test_get_highest_trait():
 
 
 
-    if __name__ == "__main__":
+if __name__ == "__main__":
         test_make_scores()
         test_update_trait_scores()
         test_multiple_updates()
