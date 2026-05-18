@@ -68,6 +68,7 @@ def show_final_result(scores):
     print(descriptions[highest_trait])
     print("\nThanks for playing the College Personality Adventure Game :)")
 
+
 def main():
    print("=" * 60)
 print("       ✦ WELCOME TO THE COLLEGE DAY PERSONALITY ADVENTURE ✦")
@@ -326,14 +327,14 @@ else:
         ]
     }
 
-final_choice = play_scenario(final_scenario)
-scores = update_trait_scores(final_choice, scores)
+    final_choice = play_scenario(final_scenario)
+    scores = update_trait_scores(final_choice, scores)
 
-print("\nThe day has finally come to an end...")
-print("Your choices throughout the day shaped your personality result.")
+    print("\nThe day has finally come to an end...")
+    print("Your choices throughout the day shaped your personality result.")
 
-show_final_result(scores)
+    show_final_result(scores)
 
 
 if __name__ == "__main__":
-    main() 
+    main()
