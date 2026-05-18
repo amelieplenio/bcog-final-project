@@ -59,6 +59,13 @@ The five traits used throughout the game are:
 Throughout the game, the player's choices increase different personality trait scores. At the end of the game, the program determines which personality trait is strongest based on the player's decisions throughout the day.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Challenges
+
+One of my biggest challenges during this project was creating the branching scenario system. The hardest section of code was making the game change naturally depending on both the player's earlier choices and their highest personality trait later in the game. For example, after the evening scenario, the program checks the player's strongest trait and gives them a different "late night" scenario based off of it. Getting those branches to work correctly while still updating scores properly took many revisions.
+
+Another challenge was correctly committing and pushing my local VS Code files to GitHub. At first, my GitHub token authentication was not working correctly, and I also ran into merge conflicts between my local files and the online repository. It took me a while to learn how to resolve merge conflicts in Terminal and make sure my local project folder was correctly connected to the GitHub repository.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # Example Use Case:
 A user will run the program and is presented with a scenario like choosing how to spend a college day with a series of choices. Based on their answers, different scenarios will be presented, and points will be added to certain traits. After several scenarios, the program will calculate their dominant trait and display a result with a short explanation. 
 
