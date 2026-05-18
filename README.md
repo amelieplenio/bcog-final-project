@@ -1,7 +1,7 @@
 # Personality-adventure-game
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-<img width="1842" height="1214" alt="image" src="https://github.com/user-attachments/assets/022be762-c530-4318-81f2-4725450bb952" />
+<img width="1828" height="1008" alt="image" src="https://github.com/user-attachments/assets/260293fd-7d2a-4198-bd17-55a9580f15d6" />
 
 
 
