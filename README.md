@@ -19,9 +19,7 @@ Files in this Project
 - main.py: this will contain the main game logic and functions.
   (NOT DONE: still need to finish all the scenarios and end screens.)
 
-- test_project.py: This will contain tests or the testing outline.
-
-- data/: will maybe contain the scenario and personality description data
+- test-project.py: This will contain tests or the testing outline.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # Planned Functions:
@@ -57,6 +55,13 @@ The five traits used throughout the game are:
 - Neuroticism
 
 Throughout the game, the player's choices increase different personality trait scores. At the end of the game, the program determines which personality trait is strongest based on the player's decisions throughout the day.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Challenges
+
+One of my biggest challenges during this project was creating the branching scenario system. The hardest section of code was making the game change naturally depending on both the player's earlier choices and their highest personality trait later in the game. For example, after the evening scenario, the program checks the player's strongest trait and gives them a different "late night" scenario based on it. Getting those branches to work correctly while still updating scores properly took many revisions.
+
+Another challenge was correctly committing and pushing my local VS Code files to GitHub. At first, my GitHub token authentication was not working correctly, and I also ran into merge conflicts between my local files and the online repository. It took me a while to learn how to resolve merge conflicts in Terminal and make sure my local project folder was correctly connected to the GitHub repository.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # Example Use Case:
